@@ -1,0 +1,4 @@
+[1206/170840.894:ERROR:os_crypt_win.cc(93)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[1206/170841.325:ERROR:backend_impl.cc(1041)] Critical error found -8
+[1206/170841.777:WARNING:storage_block-inl.h(146)] Failed data load.
+[1206/171041.209:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
