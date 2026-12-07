@@ -1,3 +1,69 @@
-2026/12/05-02:14:51.043 7c6c Reusing MANIFEST C:/Users/Owner/OneDrive/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
-2026/12/05-02:14:51.045 7c6c Recovering log #4
-2026/12/05-02:14:51.045 7c6c Reusing old log C:/Users/Owner/OneDrive/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/000004.log 
+2026/12/06-17:17:09.730 68ec Reusing MANIFEST C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
+2026/12/06-17:17:09.731 68ec Recovering log #4
+2026/12/06-17:17:09.731 68ec Reusing old log C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/000004.log 
+2026/12/06-17:19:36.133 5d64 Level-0 table #8: started
+2026/12/06-17:19:36.138 5d64 Level-0 table #8: 71724 bytes OK
+2026/12/06-17:19:36.139 5d64 Delete type=0 #4
+2026/12/06-17:23:14.188 5d84 Level-0 table #10: started
+2026/12/06-17:23:14.192 5d84 Level-0 table #10: 76346 bytes OK
+2026/12/06-17:23:14.193 5d84 Delete type=0 #7
+2026/12/06-17:37:51.781 614c Level-0 table #12: started
+2026/12/06-17:37:51.785 614c Level-0 table #12: 73210 bytes OK
+2026/12/06-17:37:51.787 614c Delete type=0 #9
+2026/12/06-17:38:19.095 5d84 Level-0 table #14: started
+2026/12/06-17:38:19.099 5d84 Level-0 table #14: 80193 bytes OK
+2026/12/06-17:38:19.101 5d84 Delete type=0 #11
+2026/12/06-17:47:27.394 6f40 Level-0 table #16: started
+2026/12/06-17:47:27.398 6f40 Level-0 table #16: 84426 bytes OK
+2026/12/06-17:47:27.399 6f40 Delete type=0 #13
+2026/12/06-17:47:27.400 6f40 Compacting 4@0 + 1@1 files
+2026/12/06-17:47:27.403 6f40 Generated table #17@0: 4 keys, 28532 bytes
+2026/12/06-17:47:27.403 6f40 Compacted 4@0 + 1@1 files => 28532 bytes
+2026/12/06-17:47:27.404 6f40 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/06-17:47:27.405 6f40 Delete type=2 #8
+2026/12/06-17:47:27.405 6f40 Delete type=2 #10
+2026/12/06-17:47:27.405 6f40 Delete type=2 #12
+2026/12/06-17:47:27.405 6f40 Delete type=2 #14
+2026/12/06-17:47:27.405 6f40 Delete type=2 #16
+2026/12/06-17:47:59.246 5d84 Level-0 table #19: started
+2026/12/06-17:47:59.251 5d84 Level-0 table #19: 88310 bytes OK
+2026/12/06-17:47:59.252 5d84 Delete type=0 #15
+2026/12/06-18:17:43.425 6ea8 Level-0 table #21: started
+2026/12/06-18:17:43.431 6ea8 Level-0 table #21: 90987 bytes OK
+2026/12/06-18:17:43.432 6ea8 Delete type=0 #18
+2026/12/06-18:18:09.750 5d84 Level-0 table #23: started
+2026/12/06-18:18:09.755 5d84 Level-0 table #23: 63927 bytes OK
+2026/12/06-18:18:09.757 5d84 Delete type=0 #20
+2026/12/06-18:18:26.651 6ea8 Level-0 table #25: started
+2026/12/06-18:18:26.655 6ea8 Level-0 table #25: 66615 bytes OK
+2026/12/06-18:18:26.656 6ea8 Delete type=0 #22
+2026/12/06-18:18:26.657 6ea8 Compacting 4@0 + 1@1 files
+2026/12/06-18:18:26.661 6ea8 Generated table #26@0: 4 keys, 33724 bytes
+2026/12/06-18:18:26.661 6ea8 Compacted 4@0 + 1@1 files => 33724 bytes
+2026/12/06-18:18:26.662 6ea8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/06-18:18:26.663 6ea8 Delete type=2 #17
+2026/12/06-18:18:26.663 6ea8 Delete type=2 #19
+2026/12/06-18:18:26.663 6ea8 Delete type=2 #21
+2026/12/06-18:18:26.663 6ea8 Delete type=2 #23
+2026/12/06-18:18:26.663 6ea8 Delete type=2 #25
+2026/12/06-18:18:43.304 5d84 Level-0 table #28: started
+2026/12/06-18:18:43.309 5d84 Level-0 table #28: 67455 bytes OK
+2026/12/06-18:18:43.311 5d84 Delete type=0 #24
+2026/12/06-18:20:44.317 3d80 Level-0 table #30: started
+2026/12/06-18:20:44.322 3d80 Level-0 table #30: 67771 bytes OK
+2026/12/06-18:20:44.323 3d80 Delete type=0 #27
+2026/12/06-18:21:17.154 5d84 Level-0 table #32: started
+2026/12/06-18:21:17.158 5d84 Level-0 table #32: 69135 bytes OK
+2026/12/06-18:21:17.159 5d84 Delete type=0 #29
+2026/12/06-18:21:47.726 3d80 Level-0 table #34: started
+2026/12/06-18:21:47.730 3d80 Level-0 table #34: 70459 bytes OK
+2026/12/06-18:21:47.732 3d80 Delete type=0 #31
+2026/12/06-18:21:47.732 3d80 Compacting 4@0 + 1@1 files
+2026/12/06-18:21:47.736 3d80 Generated table #35@0: 4 keys, 35416 bytes
+2026/12/06-18:21:47.736 3d80 Compacted 4@0 + 1@1 files => 35416 bytes
+2026/12/06-18:21:47.737 3d80 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/06-18:21:47.738 3d80 Delete type=2 #26
+2026/12/06-18:21:47.738 3d80 Delete type=2 #28
+2026/12/06-18:21:47.738 3d80 Delete type=2 #30
+2026/12/06-18:21:47.738 3d80 Delete type=2 #32
+2026/12/06-18:21:47.738 3d80 Delete type=2 #34

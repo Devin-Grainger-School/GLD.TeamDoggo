@@ -1,3 +1,9 @@
-2026/12/06-17:08:41.038 2410 Reusing MANIFEST C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
-2026/12/06-17:08:41.042 2410 Recovering log #4
-2026/12/06-17:08:41.043 2410 Reusing old log C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/000004.log 
+2026/12/06-18:23:04.274 2600 Reusing MANIFEST C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
+2026/12/06-18:23:04.274 2600 Recovering log #33
+2026/12/06-18:23:04.275 2600 Reusing old log C:/Users/catga/Documents/GitHub/GLD.TeamDoggo/DogCounselor/Saved/webcache_4430\Local Storage\leveldb/000033.log 
+2026/12/06-18:24:10.893 1adc Level-0 table #38: started
+2026/12/06-18:24:10.898 1adc Level-0 table #38: 71578 bytes OK
+2026/12/06-18:24:10.899 1adc Delete type=0 #33
+2026/12/06-20:10:04.455 61ac Level-0 table #40: started
+2026/12/06-20:10:04.459 61ac Level-0 table #40: 75718 bytes OK
+2026/12/06-20:10:04.460 61ac Delete type=0 #37
